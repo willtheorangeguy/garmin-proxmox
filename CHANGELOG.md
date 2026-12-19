@@ -1,3 +1,7 @@
+# v0.2.1
+
+Builds 48 Connect IQ profiles across five watch families. Identical signed binaries share a download. See the release table and the Setup ZIP for the correct file.
+
 # v0.2.0
 
 Browse host and guest utilization, sort by resource usage and manage explicitly authorized guests. Start, graceful shutdown and reboot require separate gateway grants and management enabled in settings.
