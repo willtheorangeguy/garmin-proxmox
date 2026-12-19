@@ -1,4 +1,6 @@
-# v0.2.0 development preview
+# v0.2.0
+
+Browse host and guest utilization, sort by resource usage and manage explicitly authorized guests. Start, graceful shutdown and reboot require separate gateway grants and management enabled in settings.
 
 Requires WristLab Gateway v2. Adds deeper browsing, service summaries, favourites, diagnostics and charts on supported metrics. Management requires explicit grants.
 
